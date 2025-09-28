@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escencia Natural</title>
+  <!-- Enlace al archivo CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="https://i.imgur.com/NJvQjmS.jpeg" alt="Logo Escencia Natural">
+    <h1>🌿 Escencia Natural 🌸</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Sobre Nosotros</a>
+      <a href="#esencia">Nuestra Esencia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Bienvenidos a Escencia Natural</h2>
+    <p>🌿 Descubre la esencia de lo natural En Esencia Natural transformamos lo mejor del pepino en experiencias únicas. Te ofrecemos nuestros irresistibles Pepinos Locos, una explosión de sabor que combina lo fresco con lo divertido, y también nuestras cremas y mascarillas de pepino, pensadas para cuidar tu piel de forma saludable y natural. Queremos que disfrutes lo que la naturaleza nos regala: productos frescos, innovadores y con la calidad que mereces. Porque lo natural no tiene que ser aburrido, sino todo un estilo de vida...</p>
+  </section>
+
+  <section id="productos">
+    <h2>✨ Nuestros Productos ✨</h2>
+    <div class="productos">
+      <div class="producto" onclick="mostrarContenido(this)">
+        <div class="decoracion">🍃</div>
+        <h3>Pepinos Locos</h3>
+        <div class="producto-contenido">
+          <p>Un snack refrescante con salsas irresistibles.</p>
+          <p><strong>Precio:</strong> $3.000</p>
+          <img src="https://i.imgur.com/bePQhr8.jpeg" alt="Pepinos Locos">
+          <video controls>
+            <source src="https://i.imgur.com/rOmCaUN.mp4" type="video/mp4">
+          </video>
+          <video controls>
+            <source src="https://i.imgur.com/408SXFH.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+
+      <div class="producto" onclick="mostrarContenido(this)">
+        <div class="decoracion">🌸</div>
+        <h3>Crema Natural</h3>
+        <div class="producto-contenido">
+          <p>Crema elaborada a base de ingredientes naturales para tu piel.</p>
+          <p><strong>Precio:</strong> $5.000</p>
+          <img src="crema.jpg" alt="Crema Natural">
+          <video controls>
+            <source src="https://i.imgur.com/MpX7UXC.mp4" type="video/mp4">
+          </video>
+          <video controls>
+            <source src="https://i.imgur.com/cmAx4pY.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros" class="sobre-nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos Angélica, Erika, Duván, Karen y Daniela, cinco jóvenes emprendedores unidos por un mismo propósito: llevar a las personas lo mejor de la naturaleza de una manera innovadora y diferente. En Esencia Natural creemos que los grandes cambios empiezan con pequeñas ideas, y por eso transformamos el pepino en algo más que un simple alimento: lo convertimos en experiencias que generan sabor, frescura y bienestar. Nosotros queremos que nuestros productos no solo se disfruten, sino que también transmitan alegría, salud y el valor de lo natural. 🌿💖..</p>
+    <img src="https://i.imgur.com/obeMHWI.jpeg" alt="Nuestro equipo">
+  </section>
+
+  <section id="esencia" class="esencia">
+    <h2>Nuestra Esencia</h2>
+    <h3>🌟 Misión</h3>
+    <p>Ofrecer productos naturales, frescos y saludables que promuevan el bienestar y la alegría en cada cliente.</p>
+    <h3>🌱 Visión</h3>
+    <p>Ser reconocidos como un emprendimiento líder en productos naturales dentro de nuestra comunidad, inspirando un estilo de vida sano y sostenible.</p>
+    <h3>💚 Valores</h3>
+    <p>Compromiso con la calidad, respeto por la naturaleza, trabajo en equipo y pasión por lo que hacemos.</p>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <a href="https://www.instagram.com/esencianatural1o2?igsh=MW9lb20xczY3eTAzMw==" target="_blank">Instagram</a>
+    <a href="https://www.tiktok.com/@esencianatural1o2?_t=ZS-8zc9ezVDBpa&_r=1" target="_blank">TikTok</a>
+  </section>
+
+  <script>
+    function mostrarContenido(elemento) {
+      let contenido = elemento.querySelector('.producto-contenido');
+      let abierto = contenido.style.display === 'block';
+      document.querySelectorAll('.producto-contenido').forEach(c => c.style.display = 'none');
+      contenido.style.display = abierto ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>
