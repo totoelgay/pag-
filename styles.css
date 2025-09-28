@@ -1,0 +1,128 @@
+body {
+  font-family: 'Comic Neue', cursive;
+  margin: 0;
+  background-color: #fdfcfb;
+  color: #444;
+}
+
+header {
+  background-color: #a8d5ba;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 5px solid #f9c5d5;
+}
+
+header img {
+  max-width: 120px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #444;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: 'Comic Neue', cursive;
+  color: #444;
+}
+
+/* Productos */
+.productos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.producto {
+  background: #fff;
+  border: 4px solid #f9c5d5;
+  border-radius: 20px;
+  width: 250px;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.producto:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.producto h3 {
+  margin: 10px 0;
+  color: #555;
+}
+
+.producto-contenido {
+  display: none;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #666;
+}
+
+.producto-contenido video, .producto-contenido img {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 10px;
+}
+
+.decoracion {
+  font-size: 20px;
+  color: #f9c5d5;
+  margin: 10px 0;
+}
+
+/* Sobre nosotros */
+.sobre-nosotros img {
+  max-width: 250px;
+  border-radius: 20px;
+  border: 4px solid #a8d5ba;
+  margin-top: 20px;
+}
+
+/* Nuestra Esencia */
+.esencia {
+  background-color: #e9f7ef;
+  border-top: 5px solid #a8d5ba;
+  border-bottom: 5px solid #f9c5d5;
+  padding: 40px 20px;
+}
+
+.esencia h3 {
+  margin-top: 20px;
+  color: #555;
+}
+
+.esencia p {
+  max-width: 700px;
+  margin: 10px auto;
+  line-height: 1.6;
+}
+
+/* Contacto */
+.contacto a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  background-color: #f9c5d5;
+  color: #444;
+  transition: background 0.3s;
+}
+
+.contacto a:hover {
+  background-color: #f4a9c4;
+}
